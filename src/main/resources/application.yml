@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: state-pattern-spring-boot
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/orders
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: create
+

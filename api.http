@@ -1,0 +1,13 @@
+@url = http://localhost:8080
+
+### Health
+GET {{url}}/actuator/health
+
+### Create Order
+POST {{url}}/orders
+Content-Type: application/json
+
+{
+  "owner": "{{$random.uuid}}",
+  "comments": "This is a comment"
+}
